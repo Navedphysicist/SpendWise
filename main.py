@@ -26,7 +26,6 @@ app.include_router(auth.router)
 app.include_router(income.router)
 app.include_router(expense.router)
 app.include_router(balance.router)
-
 @app.get("/")
 def read_root():
     return {"message": "Welcome to SpendWise API"} 
